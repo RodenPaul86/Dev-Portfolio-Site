@@ -225,9 +225,7 @@
         <!-- Thumbnail grid (filled in by the script below) -->
         <div class="projects-grid" id="projects-grid"></div>
 
-        <div class="center-container">
-            <button class="btn btn-color-2 project-btn mobile-only-btn" onclick="location.href='https://apps.apple.com/us/developer/paul-roden-ii/id693041126'">More Apps</button>
-        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='#contact'">
 
         <!-- Detail view -->
         <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title">
@@ -241,7 +239,7 @@
             </div>
         </dialog>
 
-        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='#contact'"/>
+        
     </section>
 
     <script>
@@ -287,15 +285,18 @@
                 links: [{ label: "App Store", url: "https://apps.apple.com/us/app/astroid-saga/id1205737245" }]
             },
             {
-                title: "TaskSync Website",
-                type: "Website",
+                title: "Test Project",
+                type: "Project",
                 image: "./assets/image-tasksync-website.png",
-                description: "Website for the TaskSync app.",
+                description: "This is just a test project app or website. Replace with your own description.",
                 links: [
                     { image: "./assets/Badge_AppStore_Black.svg", label: "Visit Site", url: "https://tasksync.app" },
                     { image: "./assets/Badge_GooglePlay.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
                     { image: "./assets/Badge_PWA_WebApp.png", label: "GitHub", url: "https://github.com/RodenPaul86/TaskSync" },
-                    { image: "./assets/Badge_GitHub.png", label: "Website", url: "https://tasksync.app" }
+                    { image: "./assets/Badge_GitHub.png", label: "Website", url: "https://tasksync.app" },
+                    { image: "./assets/Badge_IzzyOnDroid.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
+                    { image: "./assets/Badge_F-Droid.png", label: "PWA", url: "https://tasksync.app" },
+                    { image: "./assets/Badge_Codeberg.png", label: "GitHub", url: "https://github.com/RodenPaul86/TaskSync" }
                 ]
             }
             // Add more, e.g.:
