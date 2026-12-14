@@ -404,10 +404,54 @@
                 <label for="message">Message</label>
                 <textarea id="message" name="message" rows="6" required></textarea>
             </div>
+            
+            <!-- hCaptcha -->
+             <div 
+             class="h-captcha"
+             data-captcha="true"
+             data-theme="dark"
+             data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2">
+            </div>
+
             <button type="submit" class="btn btn-color-1 form-submit-btn">Send Message</button>
             <p id="form-status" class="form-status"></p>
         </form>
+        
+        <!-- Web3Forms Script -->
+         <script src="https://web3forms.com/client/script.js" async defer></script>
+         
+         <!-- CAPTCHA Validation -->
+          <script>
+          document.getElementById('contact-form').addEventListener('submit', function(e) {
+            const captchaResponse = this.querySelector(
+                'textarea[name="h-captcha-response"]'
+            );
+            
+            if (!captchaResponse || !captchaResponse.value.trim()) {
+                e.preventDefault();
+                alert('Please complete the CAPTCHA before submitting your message.');
+            }
+        });
+        </script>
+            
+        <script>document.getElementById('access_key_input').value = CONFIG.web3formsKey;</script>
+
+
+
+
+
+
+
+
+
     </div>
+
+
+
+
+
+
+
 </section>
 
 <!-- FOOTER -->
