@@ -247,58 +247,64 @@
         // type: "App" or "Website". links: label + url (optional).
         const projects = [
             {
-                title: "TaskSync",
-                type: "App",
-                image: "./assets/image-tasksync.png",
-                description: "Replace with a short description of TaskSync.",
-                links: [{ label: "GitHub", url: "https://github.com/RodenPaul86/TaskSync" }]
-            },
-            {
-                title: "DocMatic",
-                type: "App",
-                image: "./assets/image-docmatic.png",
-                description: "A document scanning app for iPhone and iPad. Replace with your own description.",
-                links: [
-                    { label: "Website", url: "https://docmatic.app" },
-                    { label: "GitHub", url: "https://github.com/RodenPaul86/DocMatic" }
-                ]
-            },
-            {
                 title: "ProLight",
                 type: "App",
                 image: "./assets/image-prolight.png",
-                description: "A flashlight utility for iPhone. Replace with your own description.",
-                links: [{ label: "App Store", url: "https://apps.apple.com/us/app/prolight/id1173567157" }]
+                description: "ProLight is your all-in-one flashlight companion, featuring powerful lighting, SOS signals, fitness tracking, interactive maps, and Morse code—all without annoying pop-up ads.",
+                links: [
+                    { image: "./assets/Badge_AppStore_Black.svg", label: "Visit Site", url: "https://apps.apple.com/us/app/prolight/id1173567157" },
+                    //{ image: "./assets/Badge_GooglePlay.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
+                    //{ image: "./assets/Badge_GitHub.png", label: "Website", url: "https://tasksync.app" }
+                ]
             },
             {
                 title: "Noel",
                 type: "App",
                 image: "./assets/image-noel.png",
-                description: "A Christmas countdown app for iPhone. Replace with your own description.",
-                links: [{ label: "App Store", url: "https://apps.apple.com/us/app/noel-christmas-countdown/id1161557247" }]
-            },
-            {
-                title: "Astroid Saga",
-                type: "App",
-                image: "./assets/image-astroid-saga.png",
-                description: "A space-themed arcade game for iPhone. Replace with your own description.",
-                links: [{ label: "App Store", url: "https://apps.apple.com/us/app/astroid-saga/id1205737245" }]
-            },
-            {
-                title: "Test Project",
-                type: "Project",
-                image: "./assets/image-tasksync-website.png",
-                description: "This is just a test project app or website. Replace with your own description.",
+                description: "Noel is your cozy companion for the holiday season, bringing together Christmas countdowns, festive widgets, gift ideas, recipes, activities, and music sheets—all in one place. Make every moment of Christmas magical!",
                 links: [
-                    { image: "./assets/Badge_AppStore_Black.svg", label: "Visit Site", url: "https://tasksync.app" },
-                    { image: "./assets/Badge_GooglePlay.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
-                    { image: "./assets/Badge_PWA_WebApp.png", label: "GitHub", url: "https://github.com/RodenPaul86/TaskSync" },
-                    { image: "./assets/Badge_GitHub.png", label: "Website", url: "https://tasksync.app" },
-                    { image: "./assets/Badge_IzzyOnDroid.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
-                    { image: "./assets/Badge_F-Droid.png", label: "PWA", url: "https://tasksync.app" },
-                    { image: "./assets/Badge_Codeberg.png", label: "GitHub", url: "https://github.com/RodenPaul86/TaskSync" }
+                    { image: "./assets/Badge_AppStore_Black.svg", label: "Visit Site", url: "https://apps.apple.com/us/app/noel-christmas-countdown/id1161557247" },
+                    //{ image: "./assets/Badge_GooglePlay.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
+                    //{ image: "./assets/Badge_GitHub.png", label: "Website", url: "https://tasksync.app" }
                 ]
-            }
+            },
+            {
+                title: "DocMatic",
+                type: "App",
+                image: "./assets/image-docmatic.png",
+                description: "DocMatic makes scanning, organizing, and sharing documents effortless. Capture high-quality scans, create multi-page PDFs, and protect sensitive files with Face ID or Touch ID—all from your iPhone or iPad.",
+                links: [
+                    { image: "./assets/Badge_AppStore_Black.svg", label: "Visit Site", url: "https://apps.apple.com/us/app/docmatic-document-scanner/id6740615012" },
+                    //{ image: "./assets/Badge_GooglePlay.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
+                    //{ image: "./assets/Badge_GitHub.png", label: "Website", url: "https://github.com/RodenPaul86/DocMatic" }
+                ]
+            },
+            {
+                title: "TaskSync",
+                type: "App",
+                image: "./assets/image-tasksync.png",
+                description: "TaskSync is your ultimate productivity companion, helping you stay organized and accomplish more with intelligent task management, seamless integration, and a user-friendly interface.",
+                links: [
+                    { image: "./assets/Badge_AppStore_Black.svg", label: "Visit Site", url: "https://apps.apple.com/us/app/tasksync-daily-planner/id6737742961" },
+                    //{ image: "./assets/Badge_GooglePlay.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
+                    //{ image: "./assets/Badge_GitHub.png", label: "Website", url: "https://github.com/RodenPaul86/TaskSync" }
+                ]
+            },
+            //{
+            //    title: "Test Project",
+            //    type: "Project",
+            //    image: "./assets/image-tasksync-website.png",
+            //    description: "This is just a test project app or website. Replace with your own description.",
+            //    links: [
+            //        { image: "./assets/Badge_AppStore_Black.svg", label: "Visit Site", url: "https://tasksync.app" },
+            //        { image: "./assets/Badge_GooglePlay.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
+            //        { image: "./assets/Badge_PWA_WebApp.png", label: "GitHub", url: "https://github.com/RodenPaul86/TaskSync" },
+            //        { image: "./assets/Badge_GitHub.png", label: "Website", url: "https://tasksync.app" },
+            //        { image: "./assets/Badge_IzzyOnDroid.png", label: "App Store", url: "https://apps.apple.com/us/app/tasksync/id123456789" },
+            //        { image: "./assets/Badge_F-Droid.png", label: "PWA", url: "https://tasksync.app" },
+            //        { image: "./assets/Badge_Codeberg.png", label: "GitHub", url: "https://github.com/RodenPaul86/TaskSync" }
+            //    ]
+            //}
             // Add more, e.g.:
             // {
             //     title: "ACS Website",
